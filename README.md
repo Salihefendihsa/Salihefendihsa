@@ -5,6 +5,32 @@
   <img alt="Hilmi Salih Altınışık — Software Engineer & Product Builder. Building operational software across logistics, field service, business automation and autonomous AI systems. Product domains: Logistics (Navlonix), Field Operations (Nilüfer İlaçlama), Business Systems (Finans Pro, Tatlı Durağı), Autonomous AI (SALIH-AI-COMPANY)." src="assets/v5/hero-desktop-light.svg" width="100%">
 </picture>
 
+<!-- PORTFOLYO-VITRIN:START (elle yazıldı; üretici betikler bu bölgeye dokunmaz) -->
+## ▶ Play my portfolio
+
+<sub>My portfolio is a small game: walk through a studio, enter a room for each category and watch every project play on its own screen.</sub>
+
+<a href="https://salihefendihsa.github.io/portfolyo/"><img src="assets/portfolio/workshop-gameplay.gif" alt="Gameplay of Salih's Workshop: the start card, the character walking through the studio, the Joint Projects room where each screen plays a project and the MEDWAY intro video starts when the character stands in front of it, then the Businesses room where the Nilüfer İlaçlama project opens and explains itself." width="100%"></a>
+
+<table>
+<tr>
+<td width="30%" valign="top"><a href="https://salihefendihsa.github.io/portfolyo/"><img src="assets/portfolio/workshop-phone.gif" alt="The same workshop on a phone: tap where you want to walk, tap a screen to open the project." width="100%"></a></td>
+<td valign="top">
+
+**Salih's Workshop** — 42 projects in 8 rooms
+
+- **Every door is a category:** client work, my own products, joint projects, AI, games, film & web, tools and coursework.
+- **Every screen plays a project.** Stand in front of one and its intro video starts and it tells you what it does, who it is for and where it stands.
+- **Open it** for the screenshots, my part in the work and the live links.
+- Keyboard, mouse or touch; Turkish and English.
+
+**[▶ Play in your browser](https://salihefendihsa.github.io/portfolyo/)** · [All projects as a list](https://salihefendihsa.github.io/portfolyo/projeler/) · [Joint projects](https://salihefendihsa.github.io/portfolyo/projeler/?ortak=1)
+
+</td>
+</tr>
+</table>
+<!-- PORTFOLYO-VITRIN:END -->
+
 <!-- PROOF:START -->
 <picture>
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/v5/proof-mobile-dark.svg">
