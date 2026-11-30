@@ -6,10 +6,27 @@
 </picture>
 
 <!-- PORTFOLYO-VITRIN:START (elle yazıldı; üretici betikler bu bölgeye dokunmaz) -->
+## ▶ Play my portfolio
+
+<sub>My portfolio is a small game: walk through a studio, enter a room for each category and watch every project play on its own screen.</sub>
+
+<a href="https://salihefendihsa.github.io/portfolyo/"><img src="assets/portfolio/workshop-gameplay.gif" alt="Gameplay of Salih's Workshop: the start card, the character walking through the studio, the Joint Projects room where each screen plays a project and the MEDWAY intro video starts when the character stands in front of it, then the Businesses room where the Nilüfer İlaçlama project opens and explains itself." width="100%"></a>
+
 <table>
 <tr>
-<td width="46%"><a href="https://salihefendihsa.github.io/portfolyo/"><img src="https://github.com/Salihefendihsa/portfolyo/raw/main/docs/previews/masaustu.png" alt="Salih's Workshop portfolio: a pixel-art night workshop where each object opens a real project." width="100%"></a></td>
-<td valign="middle"><b>Salih'in Atölyesi · interactive portfolio</b><br><sub>A pixel-art workshop where every object opens real work: a code-to-film system, a playable 3D game, a document-extraction library and a JPEG experiment you can run in the browser.</sub><br><br><a href="https://salihefendihsa.github.io/portfolyo/">Open the portfolio</a> · <a href="https://salihefendihsa.github.io/portfolyo/deney-masasi/">Try a demo</a> · <a href="https://salihefendihsa.github.io/portfolyo/projeler/">Project catalog</a></td>
+<td width="30%" valign="top"><a href="https://salihefendihsa.github.io/portfolyo/"><img src="assets/portfolio/workshop-phone.gif" alt="The same workshop on a phone: tap where you want to walk, tap a screen to open the project." width="100%"></a></td>
+<td valign="top">
+
+**Salih's Workshop** — 42 projects in 8 rooms
+
+- **Every door is a category:** client work, my own products, joint projects, AI, games, film & web, tools and coursework.
+- **Every screen plays a project.** Stand in front of one and its intro video starts and it tells you what it does, who it is for and where it stands.
+- **Open it** for the screenshots, my part in the work and the live links.
+- Keyboard, mouse or touch; Turkish and English.
+
+**[▶ Play in your browser](https://salihefendihsa.github.io/portfolyo/)** · [All projects as a list](https://salihefendihsa.github.io/portfolyo/projeler/) · [Joint projects](https://salihefendihsa.github.io/portfolyo/projeler/?ortak=1)
+
+</td>
 </tr>
 </table>
 <!-- PORTFOLYO-VITRIN:END -->
