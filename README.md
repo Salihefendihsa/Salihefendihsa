@@ -5,6 +5,15 @@
   <img alt="Hilmi Salih Altınışık — Software Engineer & Product Builder. Building operational software across logistics, field service, business automation and autonomous AI systems. Product domains: Logistics (Navlonix), Field Operations (Nilüfer İlaçlama), Business Systems (Finans Pro, Tatlı Durağı), Autonomous AI (SALIH-AI-COMPANY)." src="assets/v5/hero-desktop-light.svg" width="100%">
 </picture>
 
+<!-- PORTFOLYO-VITRIN:START (elle yazıldı; üretici betikler bu bölgeye dokunmaz) -->
+<table>
+<tr>
+<td width="46%"><a href="https://salihefendihsa.github.io/portfolyo/"><img src="https://github.com/Salihefendihsa/portfolyo/raw/main/docs/previews/masaustu.png" alt="Salih's Workshop portfolio: a pixel-art night workshop where each object opens a real project." width="100%"></a></td>
+<td valign="middle"><b>Salih'in Atölyesi · interactive portfolio</b><br><sub>A pixel-art workshop where every object opens real work: a code-to-film system, a playable 3D game, a document-extraction library and a JPEG experiment you can run in the browser.</sub><br><br><a href="https://salihefendihsa.github.io/portfolyo/">Open the portfolio</a> · <a href="https://salihefendihsa.github.io/portfolyo/deney-masasi/">Try a demo</a> · <a href="https://salihefendihsa.github.io/portfolyo/projeler/">Project catalog</a></td>
+</tr>
+</table>
+<!-- PORTFOLYO-VITRIN:END -->
+
 <!-- PROOF:START -->
 <picture>
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/v5/proof-mobile-dark.svg">
