@@ -36,7 +36,7 @@
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/v5/proof-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/v5/proof-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/v5/proof-desktop-dark.svg">
-  <img alt="Verified engineering footprint: 8,613 GitHub contributions in the last year, 8,074 commits authored in the last 365 days, 48 repositories contributed to, 60 owned repositories, 6 verified collaborations; last published successful measurement 2026-11-20T03:04:31Z" src="assets/v5/proof-desktop-light.svg" width="100%">
+  <img alt="Verified engineering footprint: 10,181 GitHub contributions in the last year, 9,634 commits authored in the last 365 days, 69 repositories contributed to, 77 owned repositories, 10 verified collaborations; last published successful measurement 2026-12-11T15:19:20Z" src="assets/v5/proof-desktop-light.svg" width="100%">
 </picture>
 
 <details>
@@ -44,15 +44,15 @@
 
 <br>
 
-- **8,613 GitHub contributions in the last year** (8,588 in 2026 so far) — the same numbers GitHub shows above the profile graph: GraphQL `contributionsCollection` calendar `totalContributions` for the rolling last-year window [2025-11-20T03:04:31Z, 2026-11-20T03:04:31Z]. GitHub reports 8,490 restricted contributions in this collection; their repository identities are not published here. This total follows GitHub's contribution rules and is not a commit count. [View the graph](https://github.com/Salihefendihsa).
-- **8,074 commits authored in the last 365 days** — 45 public and 8,029 private. GitHub-linked author login on accessible repositories' default branches; each SHA counted once across repositories. This authored-commit measure has a different time window and eligibility rules from the contribution graph.
-- **704 estimated coding hours in the last 365 days** — derived from the timestamps of the authored commits above (251 working sessions). Commits less than 2 hours apart are one session and the time between them is counted; each session adds 30 minutes for work before its first commit. Time without commits (reading, design, meetings) is not counted, so this is an estimate, not a timesheet.
-- **48 repositories contributed to** — 42 owned and 6 partner-owned. A qualifying authored default-branch commit or authored pull request in the period is required.
-- **60 owned repositories** — 24 public and 36 private, as visible to the statistics credential at measurement time; this snapshot includes the profile repository.
-- **6 verified collaborations** — partner-owned repositories with a qualifying commit or pull request in the period. Mere access is not evidence.
-- **Authored activity period:** UTC [2025-11-20T03:04:31Z, 2026-11-20T03:04:31Z) (365 days). Last published successful measurement: 2026-11-20T03:04:31Z. Access scope: repositories visible to the owner's credential. The profile repository is excluded from activity counts so automated card commits cannot raise them. Hourly runs are not instant synchronization. If values have not changed, the last published successful time stays visible and no commit is made; newer successful no-op runs appear in Actions history.
+- **10,181 GitHub contributions in the last year** (10,158 in 2026 so far) — the same numbers GitHub shows above the profile graph: GraphQL `contributionsCollection` calendar `totalContributions` for the rolling last-year window [2025-12-11T15:19:20Z, 2026-12-11T15:19:20Z]. GitHub reports 10,025 restricted contributions in this collection; their repository identities are not published here. This total follows GitHub's contribution rules and is not a commit count. [View the graph](https://github.com/Salihefendihsa).
+- **9,634 commits authored in the last 365 days** — 71 public and 9,563 private. GitHub-linked author login on accessible repositories' default branches; each SHA counted once across repositories. This authored-commit measure has a different time window and eligibility rules from the contribution graph.
+- **819 estimated coding hours in the last 365 days** — derived from the timestamps of the authored commits above (277 working sessions). Commits less than 2 hours apart are one session and the time between them is counted; each session adds 30 minutes for work before its first commit. Time without commits (reading, design, meetings) is not counted, so this is an estimate, not a timesheet.
+- **69 repositories contributed to** — 59 owned and 10 partner-owned. A qualifying authored default-branch commit or authored pull request in the period is required.
+- **77 owned repositories** — 26 public and 51 private, as visible to the statistics credential at measurement time; this snapshot includes the profile repository.
+- **10 verified collaborations** — partner-owned repositories with a qualifying commit or pull request in the period. Mere access is not evidence.
+- **Authored activity period:** UTC [2025-12-11T15:19:20Z, 2026-12-11T15:19:20Z) (365 days). Last published successful measurement: 2026-12-11T15:19:20Z. Access scope: repositories visible to the owner's credential. The profile repository is excluded from activity counts so automated card commits cannot raise them. Hourly runs are not instant synchronization. If values have not changed, the last published successful time stays visible and no commit is made; newer successful no-op runs appear in Actions history.
 - Private contribution visibility and credential access can change which contributions GitHub returns.
-- **Code by language** across token-visible owned repositories: TypeScript 52.2 %, Dart 16.6 %, C# 8.3 %, Python 7.7 %, PLpgSQL 7.0 %, HTML 3.3 %, Other 4.9 %. GitHub language bytes measured with the same credential on 2026-11-20.
+- **Code by language** across token-visible owned repositories: TypeScript 46.5 %, Dart 13.9 %, HTML 9.9 %, Python 9.3 %, C# 8.2 %, PLpgSQL 6.8 %, Other 5.4 %. GitHub language bytes measured with the same credential on 2026-12-11.
 
 </details>
 <!-- PROOF:END -->
@@ -161,7 +161,7 @@ Running several development projects with AI agents only makes sense if agents c
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/v5/collaborations-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/v5/collaborations-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/v5/collaborations-desktop-dark.svg">
-  <img alt="Verified collaborations on partner-owned products: Sticker &amp; Label Studio — Web studio for school name stickers and print-ready labels. (Lead contributor, 71 authored commits · 2 PRs (12m), Delivered, Partner-owned · private); Couples Companion App — Flutter app that helps couples share how they feel, without a fight. (Core contributor, 39 authored commits · 36 PRs (12m), In development, Partner-owned · private); Invitation Design Studio — Interactive studio for wedding and event invitations with print export. (Lead contributor, 5 authored commits · 0 PRs (12m), Delivered, Partner-owned · private); Product Photo Studio — On-device product photo studio that exports social-ready posts and stories. (Contributor, 2 authored commits · 0 PRs (12m), In development, Partner-owned · private)" src="assets/v5/collaborations-desktop-light.svg" width="100%">
+  <img alt="Verified collaborations on partner-owned products: Sticker &amp; Label Studio — Web studio for school name stickers and print-ready labels. (Lead contributor, 71 authored commits · 2 PRs (12m), Delivered, Partner-owned · private); Couples Companion App — Flutter app that helps couples share how they feel, without a fight. (Core contributor, 41 authored commits · 39 PRs (12m), In development, Partner-owned · private); Invitation Design Studio — Interactive studio for wedding and event invitations with print export. (Lead contributor, 6 authored commits · 0 PRs (12m), Delivered, Partner-owned · private); Product Photo Studio — On-device product photo studio that exports social-ready posts and stories. (Contributor, 3 authored commits · 0 PRs (12m), In development, Partner-owned · private)" src="assets/v5/collaborations-desktop-light.svg" width="100%">
 </picture>
 
 <!-- PORTFOLIO:END -->
@@ -196,14 +196,14 @@ Running several development projects with AI agents only makes sense if agents c
 | **Nalbur Stok**<br><sub>React 19 · TypeScript · Vite · TanStack · Supabase · Solo engineer · Maintained · Private</sub> | Virtualised 100K-row product tables, reports and a Supabase backend. |
 | **Optivark**<br><sub>React · TypeScript · Vite · GSAP · Solo engineer · In development · Private</sub> | Marketing site and solution catalogue for the software practice behind these products: logistics and dispatch, production optimisation, field-team mobile apps and barcode / QR tooling. |
 | **Sticker & Label Studio**<br><sub>Next.js · TypeScript · Supabase · Cloudflare · Lead contributor · 71 authored commits · 2 PRs (12m) · Delivered · Partner-owned · private</sub> | Template library, positioned text editor, bulk generation from Excel and CSV, millimetre-accurate print layouts and Word export. |
-| **Couples Companion App**<br><sub>Flutter · Dart · Supabase · Core contributor · 39 authored commits · 36 PRs (12m) · In development · Partner-owned · private</sub> | Emotion signals, shared goals, daily check-in nudges, a character quiz and weekly insights, delivered through reviewed pull requests with accessibility tests. |
-| **Invitation Design Studio**<br><sub>React · Vite · JavaScript · Lead contributor · 5 authored commits · 0 PRs (12m) · Delivered · Partner-owned · private</sub> | Parses pasted invitation text into fields, applies templates and phrase libraries, previews live and exports print-ready Word documents. |
-| **Product Photo Studio**<br><sub>Flutter · Dart · on-device ML · Supabase · Contributor · 2 authored commits · 0 PRs (12m) · In development · Partner-owned · private</sub> | Guided 360° capture, fully on-device background removal, studio backgrounds and post, carousel and story export for small sellers. |
+| **Couples Companion App**<br><sub>Flutter · Dart · Supabase · Core contributor · 41 authored commits · 39 PRs (12m) · In development · Partner-owned · private</sub> | Emotion signals, shared goals, daily check-in nudges, a character quiz and weekly insights, delivered through reviewed pull requests with accessibility tests. |
+| **Invitation Design Studio**<br><sub>React · Vite · JavaScript · Lead contributor · 6 authored commits · 0 PRs (12m) · Delivered · Partner-owned · private</sub> | Parses pasted invitation text into fields, applies templates and phrase libraries, previews live and exports print-ready Word documents. |
+| **Product Photo Studio**<br><sub>Flutter · Dart · on-device ML · Supabase · Contributor · 3 authored commits · 0 PRs (12m) · In development · Partner-owned · private</sub> | Guided 360° capture, fully on-device background removal, studio backgrounds and post, carousel and story export for small sellers. |
 
 </details>
 
 <details>
-<summary><b>Tools &amp; Research</b> (6)</summary>
+<summary><b>Tools &amp; Research</b> (8)</summary>
 
 | Project | What it does |
 | --- | --- |
@@ -211,6 +211,8 @@ Running several development projects with AI agents only makes sense if agents c
 | [LLM Chatbot](https://github.com/Salihefendihsa/LLMChatbot)<br><sub>C\# · .NET · Public</sub> | Streaming, multi-turn chatbot backend on the OpenAI-compatible Chat Completions API with a console client and tests. |
 | [Local Documents](https://github.com/Salihefendihsa/navlonix-localdocuments)<br><sub>C\# · .NET · Public</sub> | Local PDF text extraction and image OCR for .NET, with bounded helper processes, cancellation and explicit failure states. |
 | [MultiLang Translator](https://github.com/Salihefendihsa/MultiLangTranslator)<br><sub>C\# · .NET 8 · WPF · MVVM · Public</sub> | WPF desktop app translating text into several languages in parallel, with auto-detection, caching, history and an offline mock provider. |
+| [portfolyo](https://github.com/Salihefendihsa/portfolyo)<br><sub>Astro · Public</sub> | Salih'in Atölyesi: her nesnesi gerçek bir işi açan piksel atölye ve proje kataloğu |
+| [renk-dalgasi](https://github.com/Salihefendihsa/renk-dalgasi)<br><sub>JavaScript · Public</sub> | Koddan çizilen sinematik Türkçe 'Ya … olsaydı?' filmleri için üretim sistemi |
 | [RSU JPEG Compression](https://github.com/Salihefendihsa/rsu-jpeg-compression)<br><sub>Python · NumPy · SciPy · Public</sub> | Research experiment: a custom random-number generator drives dynamic JPEG quantization tables, benchmarked against the standard table. |
 | [Shape Classifier](https://github.com/Salihefendihsa/ShapeClassifier)<br><sub>C\# · .NET 8 · OpenCvSharp · ML.NET · Public</sub> | Geometric shape recognition: synthetic data, OpenCV pre-processing, Hu-moment features and an ML.NET classifier. |
 

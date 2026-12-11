@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="608" viewBox="0 0 1200 608" role="img" aria-labelledby="t d">
   <title id="t">Selected collaborations — Sticker &amp; Label Studio, Couples Companion App, Invitation Design Studio, Product Photo Studio</title>
-  <desc id="d">Verified collaborations on partner-owned products: Sticker &amp; Label Studio — Lead contributor, 71 authored commits · 2 PRs (12m), Delivered, Partner-owned · private; Couples Companion App — Core contributor, 39 authored commits · 36 PRs (12m), In development, Partner-owned · private; Invitation Design Studio — Lead contributor, 5 authored commits · 0 PRs (12m), Delivered, Partner-owned · private; Product Photo Studio — Contributor, 2 authored commits · 0 PRs (12m), In development, Partner-owned · private</desc>
+  <desc id="d">Verified collaborations on partner-owned products: Sticker &amp; Label Studio — Lead contributor, 71 authored commits · 2 PRs (12m), Delivered, Partner-owned · private; Couples Companion App — Core contributor, 41 authored commits · 39 PRs (12m), In development, Partner-owned · private; Invitation Design Studio — Lead contributor, 6 authored commits · 0 PRs (12m), Delivered, Partner-owned · private; Product Photo Studio — Contributor, 3 authored commits · 0 PRs (12m), In development, Partner-owned · private</desc>
   <style>@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@keyframes draw{from{stroke-dashoffset:1200}to{stroke-dashoffset:0}}.rise{opacity:0;animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}.draw{stroke-dasharray:1200;animation:draw 1.6s ease-out .5s both}.fade{opacity:0;animation:rise 1s ease-out forwards}.trace{stroke-dasharray:100;animation:trace 1.4s ease-out .35s both}@keyframes trace{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}@keyframes flow{to{stroke-dashoffset:-24}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes breathe{from{opacity:.35}to{opacity:1}}@keyframes ping{from{transform:scale(1);opacity:.5}to{transform:scale(2.2);opacity:0}}@keyframes travel{from{transform:translate(0,0)}to{transform:translate(var(--dx,0px),var(--dy,0px))}}.flow{stroke-dasharray:6 6;animation:flow 1.8s linear infinite}.spin{transform-box:view-box;animation:spin 18s linear infinite}.breathe{animation:breathe 2.8s ease-in-out infinite alternate}.ping{transform-box:fill-box;transform-origin:center;animation:ping 2.6s ease-out infinite}.travel{animation:travel 7s ease-in-out infinite alternate}@media (prefers-reduced-motion:reduce){.rise,.fade{opacity:1;animation:none}.draw,.trace,.flow,.spin,.breathe,.ping,.travel{animation:none}.draw,.trace{stroke-dasharray:none}}</style>
   <rect x="0.0" y="0.0" width="1200.0" height="608.0" fill="#101216"/>
   <rect x="0.5" y="0.5" width="1199.0" height="607.0" fill="none" rx="18" stroke="#2C3039" stroke-width="1"/>
@@ -33,7 +33,7 @@
   <text x="642" y="160" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#F1EEE6">Flutter app that helps couples share how</text>
   <text x="642" y="190" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#F1EEE6">they feel, without a fight.</text>
   <line x1="642.0" y1="200.0" x2="1130.0" y2="200.0" stroke="#2C3039" stroke-width="1"/>
-  <text x="642" y="246" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" fill="#F1EEE6" font-weight="700" letter-spacing="-1">39 commits · 36 PRs</text>
+  <text x="642" y="246" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" fill="#F1EEE6" font-weight="700" letter-spacing="-1">41 commits · 39 PRs</text>
   <rect x="943.3" y="218.0" width="186.7" height="32.0" fill="#232A45" rx="16"/>
   <text x="1037" y="245" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="16" fill="#7A90EE" text-anchor="middle" letter-spacing="1.5">CORE CONTRIBUTOR</text>
   <text x="642" y="274" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#9AA1B0">In development  ·  Partner-owned · private</text>
@@ -50,7 +50,7 @@
   <text x="70" y="436" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#F1EEE6">Interactive studio for wedding and event</text>
   <text x="70" y="466" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#F1EEE6">invitations with print export.</text>
   <line x1="70.0" y1="476.0" x2="558.0" y2="476.0" stroke="#2C3039" stroke-width="1"/>
-  <text x="70" y="522" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="29" fill="#F1EEE6" font-weight="700" letter-spacing="-1">5 commits · 0 PRs</text>
+  <text x="70" y="522" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="29" fill="#F1EEE6" font-weight="700" letter-spacing="-1">6 commits · 0 PRs</text>
   <rect x="371.3" y="494.0" width="186.7" height="32.0" fill="#232A45" rx="16"/>
   <text x="465" y="521" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="16" fill="#7A90EE" text-anchor="middle" letter-spacing="1.5">LEAD CONTRIBUTOR</text>
   <text x="70" y="550" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#9AA1B0">Delivered  ·  Partner-owned · private</text>
@@ -67,7 +67,7 @@
   <text x="642" y="436" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#F1EEE6">On-device product photo studio that exports</text>
   <text x="642" y="466" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#F1EEE6">social-ready posts and stories.</text>
   <line x1="642.0" y1="476.0" x2="1130.0" y2="476.0" stroke="#2C3039" stroke-width="1"/>
-  <text x="642" y="522" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" fill="#F1EEE6" font-weight="700" letter-spacing="-1">2 commits · 0 PRs</text>
+  <text x="642" y="522" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" fill="#F1EEE6" font-weight="700" letter-spacing="-1">3 commits · 0 PRs</text>
   <rect x="992.9" y="494.0" width="137.1" height="32.0" fill="#232A45" rx="16"/>
   <text x="1061" y="521" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="16" fill="#7A90EE" text-anchor="middle" letter-spacing="1.5">CONTRIBUTOR</text>
   <text x="642" y="550" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#9AA1B0">In development  ·  Partner-owned · private</text>
