@@ -101,12 +101,23 @@ class ReadmeTests(unittest.TestCase):
     def test_no_private_or_foreign_github_urls(self):
         with open(os.path.join(ROOT, "data", "portfolio.json"), encoding="utf-8") as fh:
             pf = json.load(fh)
-        public = {m.group(1).lower() for m in re.finditer(r"https://github\.com/" + gp.OWNER + r"/([A-Za-z0-9_.-]+)", self.readme)}
-        # every linked repository must be a claimed public source or an archive override (public by construction)
+        link = r"https://github\.com/" + gp.OWNER + r"/([A-Za-z0-9_.-]+)"
+        public = {m.group(1).lower() for m in re.finditer(link, self.readme)}
         claimed = {s["repo"].split("/")[1].lower() for p in pf["products"] for s in p["repository_sources"] if s["kind"] == "public"}
         overrides = {k.lower() for k in pf["archive_overrides"] if not k.startswith("$")}
-        for name in public:
+        # Uncurated public repositories are discovered automatically: the scheduled refresh links them in the
+        # generated ARCHIVE block only after the API confirms they are public (gp.is_listed + check_generated_text).
+        # Such a link is accepted only as a "Public" archive row inside that block; every other link in the
+        # hand-written README must still be a claimed public source or an archive override.
+        s, e = gp.find_block(self.readme, gp.ARCHIVE_START, gp.ARCHIVE_END)
+        archive_block = self.readme[s:e]
+        discovered = {m.group(1).lower() for m in re.finditer(
+            r"^\| \[[^\]]+\]\(" + link + r"\)<br><sub>[^<]*\bPublic</sub> \|", archive_block, re.M)}
+        outside = self.readme[:s] + self.readme[e:]
+        for name in {m.group(1).lower() for m in re.finditer(link, outside)}:
             self.assertIn(name, claimed | overrides, name)
+        for name in public:
+            self.assertIn(name, claimed | overrides | discovered, name)
         gp.check_generated_text(self.readme, pf, public)
         for private in ("yuk-le", "nilufer-yonetim", "talhamercan", "instagram-ai-manager", "finans-pro-backend",
                         "optivark-web", "etiketuygulamasi", "sevgilitrip", "davetiye", "aipostyaptirma"):
