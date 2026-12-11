@@ -613,6 +613,12 @@
       "summary": "Local PDF text extraction and image OCR for .NET, with bounded helper processes, cancellation and explicit failure states.",
       "stack": "C# · .NET",
       "group": "Tools & Research"
+    },
+    "efendi-games": {
+      "display_name": "Efendi Games",
+      "summary": "Neon Galaksi 3D, a space shooter you can play in the browser, install as an Android APK or add to the iPhone home screen; the repository holds the compiled site only.",
+      "stack": "HTML",
+      "group": "Tools & Research"
     }
   },
   "private_archive_entries": {
