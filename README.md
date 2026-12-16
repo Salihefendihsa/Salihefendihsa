@@ -36,7 +36,7 @@
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/v5/proof-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/v5/proof-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/v5/proof-desktop-dark.svg">
-  <img alt="Verified engineering footprint: 10,196 GitHub contributions in the last year, 9,648 commits authored in the last 365 days, 70 repositories contributed to, 78 owned repositories, 10 verified collaborations; last published successful measurement 2026-12-14T07:45:08Z" src="assets/v5/proof-desktop-light.svg" width="100%">
+  <img alt="Verified engineering footprint: 10,429 GitHub contributions in the last year, 9,863 commits authored in the last 365 days, 71 repositories contributed to, 78 owned repositories, 11 verified collaborations; last published successful measurement 2026-12-16T01:04:19Z" src="assets/v5/proof-desktop-light.svg" width="100%">
 </picture>
 
 <details>
@@ -44,15 +44,15 @@
 
 <br>
 
-- **10,196 GitHub contributions in the last year** (10,173 in 2026 so far) — the same numbers GitHub shows above the profile graph: GraphQL `contributionsCollection` calendar `totalContributions` for the rolling last-year window [2025-12-14T07:45:08Z, 2026-12-14T07:45:08Z]. GitHub reports 10,040 restricted contributions in this collection; their repository identities are not published here. This total follows GitHub's contribution rules and is not a commit count. [View the graph](https://github.com/Salihefendihsa).
-- **9,648 commits authored in the last 365 days** — 71 public and 9,577 private. GitHub-linked author login on accessible repositories' default branches; each SHA counted once across repositories. This authored-commit measure has a different time window and eligibility rules from the contribution graph.
-- **821 estimated coding hours in the last 365 days** — derived from the timestamps of the authored commits above (279 working sessions). Commits less than 2 hours apart are one session and the time between them is counted; each session adds 30 minutes for work before its first commit. Time without commits (reading, design, meetings) is not counted, so this is an estimate, not a timesheet.
-- **70 repositories contributed to** — 60 owned and 10 partner-owned. A qualifying authored default-branch commit or authored pull request in the period is required.
+- **10,429 GitHub contributions in the last year** (10,408 in 2026 so far) — the same numbers GitHub shows above the profile graph: GraphQL `contributionsCollection` calendar `totalContributions` for the rolling last-year window [2025-12-16T01:04:19Z, 2026-12-16T01:04:19Z]. GitHub reports 10,264 restricted contributions in this collection; their repository identities are not published here. This total follows GitHub's contribution rules and is not a commit count. [View the graph](https://github.com/Salihefendihsa).
+- **9,863 commits authored in the last 365 days** — 76 public and 9,787 private. GitHub-linked author login on accessible repositories' default branches; each SHA counted once across repositories. This authored-commit measure has a different time window and eligibility rules from the contribution graph.
+- **847 estimated coding hours in the last 365 days** — derived from the timestamps of the authored commits above (282 working sessions). Commits less than 2 hours apart are one session and the time between them is counted; each session adds 30 minutes for work before its first commit. Time without commits (reading, design, meetings) is not counted, so this is an estimate, not a timesheet.
+- **71 repositories contributed to** — 60 owned and 11 partner-owned. A qualifying authored default-branch commit or authored pull request in the period is required.
 - **78 owned repositories** — 26 public and 52 private, as visible to the statistics credential at measurement time; this snapshot includes the profile repository.
-- **10 verified collaborations** — partner-owned repositories with a qualifying commit or pull request in the period. Mere access is not evidence.
-- **Authored activity period:** UTC [2025-12-14T07:45:08Z, 2026-12-14T07:45:08Z) (365 days). Last published successful measurement: 2026-12-14T07:45:08Z. Access scope: repositories visible to the owner's credential. The profile repository is excluded from activity counts so automated card commits cannot raise them. Hourly runs are not instant synchronization. If values have not changed, the last published successful time stays visible and no commit is made; newer successful no-op runs appear in Actions history.
+- **11 verified collaborations** — partner-owned repositories with a qualifying commit or pull request in the period. Mere access is not evidence.
+- **Authored activity period:** UTC [2025-12-16T01:04:19Z, 2026-12-16T01:04:19Z) (365 days). Last published successful measurement: 2026-12-16T01:04:19Z. Access scope: repositories visible to the owner's credential. The profile repository is excluded from activity counts so automated card commits cannot raise them. Hourly runs are not instant synchronization. If values have not changed, the last published successful time stays visible and no commit is made; newer successful no-op runs appear in Actions history.
 - Private contribution visibility and credential access can change which contributions GitHub returns.
-- **Code by language** across token-visible owned repositories: TypeScript 46.6 %, Dart 13.8 %, HTML 9.9 %, Python 9.3 %, C# 8.2 %, PLpgSQL 6.7 %, Other 5.4 %. GitHub language bytes measured with the same credential on 2026-12-14.
+- **Code by language** across token-visible owned repositories: TypeScript 46.0 %, Dart 13.5 %, C# 9.8 %, HTML 9.7 %, Python 9.1 %, PLpgSQL 6.6 %, Other 5.5 %. GitHub language bytes measured with the same credential on 2026-12-16.
 
 </details>
 <!-- PROOF:END -->
@@ -211,7 +211,7 @@ Running several development projects with AI agents only makes sense if agents c
 | [LLM Chatbot](https://github.com/Salihefendihsa/LLMChatbot)<br><sub>C\# · .NET · Public</sub> | Streaming, multi-turn chatbot backend on the OpenAI-compatible Chat Completions API with a console client and tests. |
 | [Local Documents](https://github.com/Salihefendihsa/navlonix-localdocuments)<br><sub>C\# · .NET · Public</sub> | Local PDF text extraction and image OCR for .NET, with bounded helper processes, cancellation and explicit failure states. |
 | [MultiLang Translator](https://github.com/Salihefendihsa/MultiLangTranslator)<br><sub>C\# · .NET 8 · WPF · MVVM · Public</sub> | WPF desktop app translating text into several languages in parallel, with auto-detection, caching, history and an offline mock provider. |
-| [portfolyo](https://github.com/Salihefendihsa/portfolyo)<br><sub>Astro · Public</sub> | Salih'in Atölyesi: her nesnesi gerçek bir işi açan piksel atölye ve proje kataloğu |
+| [portfolyo](https://github.com/Salihefendihsa/portfolyo)<br><sub>Astro · Public</sub> | Salih’in Atölyesi — Yapay zekâ, oyun ve web projelerini sekiz odalı bir piksel atölyesinde keşfet. Astro ile geliştirilen interaktif portfolyo ve proje kataloğu. |
 | [renk-dalgasi](https://github.com/Salihefendihsa/renk-dalgasi)<br><sub>JavaScript · Public</sub> | Koddan çizilen sinematik Türkçe 'Ya … olsaydı?' filmleri için üretim sistemi |
 | [RSU JPEG Compression](https://github.com/Salihefendihsa/rsu-jpeg-compression)<br><sub>Python · NumPy · SciPy · Public</sub> | Research experiment: a custom random-number generator drives dynamic JPEG quantization tables, benchmarked against the standard table. |
 | [Shape Classifier](https://github.com/Salihefendihsa/ShapeClassifier)<br><sub>C\# · .NET 8 · OpenCvSharp · ML.NET · Public</sub> | Geometric shape recognition: synthetic data, OpenCV pre-processing, Hu-moment features and an ML.NET classifier. |
