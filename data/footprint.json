@@ -4,8 +4,8 @@
   "window": {
     "from": "2025-12-16",
     "to": "2026-12-16",
-    "start_utc": "2025-12-16T01:04:19Z",
-    "end_utc": "2026-12-16T01:04:19Z",
+    "start_utc": "2025-12-16T12:18:51Z",
+    "end_utc": "2026-12-16T12:18:51Z",
     "label": "Dec 2025 – Dec 2026"
   },
   "metrics": [
@@ -13,12 +13,12 @@
       "key": "github_contributions",
       "label": "Contributions in the last year",
       "short_label": "Contributions (1y)",
-      "value": 10429,
-      "note": "2026: 10,408"
+      "value": 10445,
+      "note": "2026: 10,424"
     },
     {
       "key": "commits_12m",
-      "value": 9863,
+      "value": 9877,
       "label": "Commits authored",
       "note": "365d · 76 public",
       "short_label": "Commits authored"
@@ -27,7 +27,7 @@
       "key": "coding_hours_12m",
       "label": "Coding hours (est.)",
       "short_label": "Coding hours",
-      "value": 847,
+      "value": 848,
       "note": "est. · 282 sessions"
     },
     {
@@ -56,7 +56,7 @@
     },
     {
       "name": "C#",
-      "share": 9.8
+      "share": 9.7
     },
     {
       "name": "HTML",
@@ -80,10 +80,10 @@
   "scope": "Repositories visible to the authenticated owner; default-branch commits",
   "measurement": {
     "scope": "Repositories visible to the authenticated owner; default-branch commits",
-    "commits_12m": 9863,
+    "commits_12m": 9877,
     "public": 76,
-    "private": 9787,
-    "coding_hours_12m": 847,
+    "private": 9801,
+    "coding_hours_12m": 848,
     "coding_sessions_12m": 282,
     "repos_contributed_12m": 71,
     "repos_contributed_owned": 60,
@@ -97,13 +97,13 @@
       "rolling": true,
       "from": "2025-12-16",
       "to": "2026-12-16",
-      "start_utc": "2025-12-16T01:04:19Z",
-      "end_utc": "2026-12-16T01:04:19Z"
+      "start_utc": "2025-12-16T12:18:51Z",
+      "end_utc": "2026-12-16T12:18:51Z"
     },
-    "github_contributions": 10429,
-    "restricted_contributions": 10264,
+    "github_contributions": 10445,
+    "restricted_contributions": 10280,
     "github_commit_contributions": 142,
-    "github_contributions_year": 10408,
+    "github_contributions_year": 10424,
     "profile_fingerprint": "eb12b42c8f3e9cf3c4b9010eabca97542a6f33ece37405d1acff0c68128a51c2"
   },
   "collaboration_evidence": {
@@ -128,13 +128,13 @@
       "visual_evidence": "3 commits · 0 PRs"
     }
   },
-  "measured_at_utc": "2026-12-16T01:04:19Z",
+  "measured_at_utc": "2026-12-16T12:18:51Z",
   "contribution_window": {
     "year": 2026,
     "rolling": true,
     "from": "2025-12-16",
     "to": "2026-12-16",
-    "start_utc": "2025-12-16T01:04:19Z",
-    "end_utc": "2026-12-16T01:04:19Z"
+    "start_utc": "2025-12-16T12:18:51Z",
+    "end_utc": "2026-12-16T12:18:51Z"
   }
 }
