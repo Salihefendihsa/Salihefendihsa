@@ -1,11 +1,11 @@
 {
   "$comment": "GitHub contributions use the rolling last-year window shown on the profile graph. Other activity uses token-visible repositories in rolling UTC 365-day window [start_utc,end_utc). GitHub-linked author on default-branch commits; globally unique SHA. Profile repository excluded from activity; owned count includes it. Partner evidence is authored commit or PR. No private names stored.",
-  "measured_on": "2026-12-16",
+  "measured_on": "2026-12-17",
   "window": {
-    "from": "2025-12-16",
-    "to": "2026-12-16",
-    "start_utc": "2025-12-16T21:40:35Z",
-    "end_utc": "2026-12-16T21:40:35Z",
+    "from": "2025-12-17",
+    "to": "2026-12-17",
+    "start_utc": "2025-12-17T02:18:21Z",
+    "end_utc": "2026-12-17T02:18:21Z",
     "label": "Dec 2025 – Dec 2026"
   },
   "metrics": [
@@ -13,7 +13,7 @@
       "key": "github_contributions",
       "label": "Contributions in the last year",
       "short_label": "Contributions (1y)",
-      "value": 10450,
+      "value": 10446,
       "note": "2026: 10,429"
     },
     {
@@ -95,13 +95,13 @@
     "contribution_window": {
       "year": 2026,
       "rolling": true,
-      "from": "2025-12-16",
-      "to": "2026-12-16",
-      "start_utc": "2025-12-16T21:40:35Z",
-      "end_utc": "2026-12-16T21:40:35Z"
+      "from": "2025-12-17",
+      "to": "2026-12-17",
+      "start_utc": "2025-12-17T02:18:21Z",
+      "end_utc": "2026-12-17T02:18:21Z"
     },
-    "github_contributions": 10450,
-    "restricted_contributions": 10285,
+    "github_contributions": 10446,
+    "restricted_contributions": 10281,
     "github_commit_contributions": 142,
     "github_contributions_year": 10429,
     "profile_fingerprint": "eb12b42c8f3e9cf3c4b9010eabca97542a6f33ece37405d1acff0c68128a51c2"
@@ -128,13 +128,13 @@
       "visual_evidence": "3 commits · 0 PRs"
     }
   },
-  "measured_at_utc": "2026-12-16T21:40:35Z",
+  "measured_at_utc": "2026-12-17T02:18:21Z",
   "contribution_window": {
     "year": 2026,
     "rolling": true,
-    "from": "2025-12-16",
-    "to": "2026-12-16",
-    "start_utc": "2025-12-16T21:40:35Z",
-    "end_utc": "2026-12-16T21:40:35Z"
+    "from": "2025-12-17",
+    "to": "2026-12-17",
+    "start_utc": "2025-12-17T02:18:21Z",
+    "end_utc": "2026-12-17T02:18:21Z"
   }
 }
