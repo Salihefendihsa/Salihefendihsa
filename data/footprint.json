@@ -4,8 +4,8 @@
   "window": {
     "from": "2025-12-18",
     "to": "2026-12-18",
-    "start_utc": "2025-12-18T18:48:58Z",
-    "end_utc": "2026-12-18T18:48:58Z",
+    "start_utc": "2025-12-18T22:42:50Z",
+    "end_utc": "2026-12-18T22:42:50Z",
     "label": "Dec 2025 – Dec 2026"
   },
   "metrics": [
@@ -97,8 +97,8 @@
       "rolling": true,
       "from": "2025-12-18",
       "to": "2026-12-18",
-      "start_utc": "2025-12-18T18:48:58Z",
-      "end_utc": "2026-12-18T18:48:58Z"
+      "start_utc": "2025-12-18T22:42:50Z",
+      "end_utc": "2026-12-18T22:42:50Z"
     },
     "github_contributions": 10455,
     "restricted_contributions": 10290,
@@ -128,13 +128,13 @@
       "visual_evidence": "3 commits · 0 PRs"
     }
   },
-  "measured_at_utc": "2026-12-18T18:48:58Z",
+  "measured_at_utc": "2026-12-18T22:42:50Z",
   "contribution_window": {
     "year": 2026,
     "rolling": true,
     "from": "2025-12-18",
     "to": "2026-12-18",
-    "start_utc": "2025-12-18T18:48:58Z",
-    "end_utc": "2026-12-18T18:48:58Z"
+    "start_utc": "2025-12-18T22:42:50Z",
+    "end_utc": "2026-12-18T22:42:50Z"
   }
 }
