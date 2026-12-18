@@ -4,8 +4,8 @@
   "window": {
     "from": "2025-12-18",
     "to": "2026-12-18",
-    "start_utc": "2025-12-18T06:29:19Z",
-    "end_utc": "2026-12-18T06:29:19Z",
+    "start_utc": "2025-12-18T13:47:10Z",
+    "end_utc": "2026-12-18T13:47:10Z",
     "label": "Dec 2025 – Dec 2026"
   },
   "metrics": [
@@ -13,12 +13,12 @@
       "key": "github_contributions",
       "label": "Contributions in the last year",
       "short_label": "Contributions (1y)",
-      "value": 10448,
-      "note": "2026: 10,431"
+      "value": 10455,
+      "note": "2026: 10,438"
     },
     {
       "key": "commits_12m",
-      "value": 9882,
+      "value": 9889,
       "label": "Commits authored",
       "note": "365d · 76 public",
       "short_label": "Commits authored"
@@ -27,8 +27,8 @@
       "key": "coding_hours_12m",
       "label": "Coding hours (est.)",
       "short_label": "Coding hours",
-      "value": 850,
-      "note": "est. · 283 sessions"
+      "value": 852,
+      "note": "est. · 284 sessions"
     },
     {
       "key": "owned_repos",
@@ -48,7 +48,7 @@
   "languages": [
     {
       "name": "TypeScript",
-      "share": 45.9
+      "share": 46.0
     },
     {
       "name": "Dart",
@@ -80,11 +80,11 @@
   "scope": "Repositories visible to the authenticated owner; default-branch commits",
   "measurement": {
     "scope": "Repositories visible to the authenticated owner; default-branch commits",
-    "commits_12m": 9882,
+    "commits_12m": 9889,
     "public": 76,
-    "private": 9806,
-    "coding_hours_12m": 850,
-    "coding_sessions_12m": 283,
+    "private": 9813,
+    "coding_hours_12m": 852,
+    "coding_sessions_12m": 284,
     "repos_contributed_12m": 71,
     "repos_contributed_owned": 59,
     "repos_contributed_collab": 12,
@@ -97,13 +97,13 @@
       "rolling": true,
       "from": "2025-12-18",
       "to": "2026-12-18",
-      "start_utc": "2025-12-18T06:29:19Z",
-      "end_utc": "2026-12-18T06:29:19Z"
+      "start_utc": "2025-12-18T13:47:10Z",
+      "end_utc": "2026-12-18T13:47:10Z"
     },
-    "github_contributions": 10448,
-    "restricted_contributions": 10283,
+    "github_contributions": 10455,
+    "restricted_contributions": 10290,
     "github_commit_contributions": 142,
-    "github_contributions_year": 10431,
+    "github_contributions_year": 10438,
     "profile_fingerprint": "eb12b42c8f3e9cf3c4b9010eabca97542a6f33ece37405d1acff0c68128a51c2"
   },
   "collaboration_evidence": {
@@ -128,13 +128,13 @@
       "visual_evidence": "3 commits · 0 PRs"
     }
   },
-  "measured_at_utc": "2026-12-18T06:29:19Z",
+  "measured_at_utc": "2026-12-18T13:47:10Z",
   "contribution_window": {
     "year": 2026,
     "rolling": true,
     "from": "2025-12-18",
     "to": "2026-12-18",
-    "start_utc": "2025-12-18T06:29:19Z",
-    "end_utc": "2026-12-18T06:29:19Z"
+    "start_utc": "2025-12-18T13:47:10Z",
+    "end_utc": "2026-12-18T13:47:10Z"
   }
 }
