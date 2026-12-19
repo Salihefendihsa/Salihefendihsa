@@ -4,8 +4,8 @@
   "window": {
     "from": "2025-12-19",
     "to": "2026-12-19",
-    "start_utc": "2025-12-19T07:47:31Z",
-    "end_utc": "2026-12-19T07:47:31Z",
+    "start_utc": "2025-12-19T14:03:13Z",
+    "end_utc": "2026-12-19T14:03:13Z",
     "label": "Dec 2025 – Dec 2026"
   },
   "metrics": [
@@ -13,8 +13,8 @@
       "key": "github_contributions",
       "label": "Contributions in the last year",
       "short_label": "Contributions (1y)",
-      "value": 10455,
-      "note": "2026: 10,438"
+      "value": 10456,
+      "note": "2026: 10,439"
     },
     {
       "key": "commits_12m",
@@ -39,7 +39,7 @@
     },
     {
       "key": "verified_collaborations",
-      "value": 12,
+      "value": 13,
       "label": "Verified collaborations",
       "note": "12m · commit/PR proof",
       "short_label": "Collaborations"
@@ -85,25 +85,25 @@
     "private": 9813,
     "coding_hours_12m": 852,
     "coding_sessions_12m": 284,
-    "repos_contributed_12m": 71,
+    "repos_contributed_12m": 72,
     "repos_contributed_owned": 59,
-    "repos_contributed_collab": 12,
+    "repos_contributed_collab": 13,
     "owned_repos": 78,
     "owned_public": 26,
     "owned_private": 52,
-    "verified_collaborations": 12,
+    "verified_collaborations": 13,
     "contribution_window": {
       "year": 2026,
       "rolling": true,
       "from": "2025-12-19",
       "to": "2026-12-19",
-      "start_utc": "2025-12-19T07:47:31Z",
-      "end_utc": "2026-12-19T07:47:31Z"
+      "start_utc": "2025-12-19T14:03:13Z",
+      "end_utc": "2026-12-19T14:03:13Z"
     },
-    "github_contributions": 10455,
-    "restricted_contributions": 10290,
+    "github_contributions": 10456,
+    "restricted_contributions": 10291,
     "github_commit_contributions": 142,
-    "github_contributions_year": 10438,
+    "github_contributions_year": 10439,
     "profile_fingerprint": "eb12b42c8f3e9cf3c4b9010eabca97542a6f33ece37405d1acff0c68128a51c2"
   },
   "collaboration_evidence": {
@@ -128,13 +128,13 @@
       "visual_evidence": "3 commits · 0 PRs"
     }
   },
-  "measured_at_utc": "2026-12-19T07:47:31Z",
+  "measured_at_utc": "2026-12-19T14:03:13Z",
   "contribution_window": {
     "year": 2026,
     "rolling": true,
     "from": "2025-12-19",
     "to": "2026-12-19",
-    "start_utc": "2025-12-19T07:47:31Z",
-    "end_utc": "2026-12-19T07:47:31Z"
+    "start_utc": "2025-12-19T14:03:13Z",
+    "end_utc": "2026-12-19T14:03:13Z"
   }
 }
