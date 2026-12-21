@@ -1,11 +1,11 @@
 {
   "$comment": "GitHub contributions use the rolling last-year window shown on the profile graph. Other activity uses token-visible repositories in rolling UTC 365-day window [start_utc,end_utc). GitHub-linked author on default-branch commits; globally unique SHA. Profile repository excluded from activity; owned count includes it. Partner evidence is authored commit or PR. No private names stored.",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-21",
   "window": {
-    "from": "2025-12-20",
-    "to": "2026-12-20",
-    "start_utc": "2025-12-20T17:17:57Z",
-    "end_utc": "2026-12-20T17:17:57Z",
+    "from": "2025-12-21",
+    "to": "2026-12-21",
+    "start_utc": "2025-12-21T01:11:50Z",
+    "end_utc": "2026-12-21T01:11:50Z",
     "label": "Dec 2025 – Dec 2026"
   },
   "metrics": [
@@ -13,8 +13,8 @@
       "key": "github_contributions",
       "label": "Contributions in the last year",
       "short_label": "Contributions (1y)",
-      "value": 10456,
-      "note": "2026: 10,439"
+      "value": 10457,
+      "note": "2026: 10,440"
     },
     {
       "key": "commits_12m",
@@ -95,15 +95,15 @@
     "contribution_window": {
       "year": 2026,
       "rolling": true,
-      "from": "2025-12-20",
-      "to": "2026-12-20",
-      "start_utc": "2025-12-20T17:17:57Z",
-      "end_utc": "2026-12-20T17:17:57Z"
+      "from": "2025-12-21",
+      "to": "2026-12-21",
+      "start_utc": "2025-12-21T01:11:50Z",
+      "end_utc": "2026-12-21T01:11:50Z"
     },
-    "github_contributions": 10456,
-    "restricted_contributions": 10291,
+    "github_contributions": 10457,
+    "restricted_contributions": 10292,
     "github_commit_contributions": 142,
-    "github_contributions_year": 10439,
+    "github_contributions_year": 10440,
     "profile_fingerprint": "eb12b42c8f3e9cf3c4b9010eabca97542a6f33ece37405d1acff0c68128a51c2"
   },
   "collaboration_evidence": {
@@ -128,13 +128,13 @@
       "visual_evidence": "3 commits · 0 PRs"
     }
   },
-  "measured_at_utc": "2026-12-20T17:17:57Z",
+  "measured_at_utc": "2026-12-21T01:11:50Z",
   "contribution_window": {
     "year": 2026,
     "rolling": true,
-    "from": "2025-12-20",
-    "to": "2026-12-20",
-    "start_utc": "2025-12-20T17:17:57Z",
-    "end_utc": "2026-12-20T17:17:57Z"
+    "from": "2025-12-21",
+    "to": "2026-12-21",
+    "start_utc": "2025-12-21T01:11:50Z",
+    "end_utc": "2026-12-21T01:11:50Z"
   }
 }
