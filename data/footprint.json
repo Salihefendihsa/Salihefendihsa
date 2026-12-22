@@ -4,8 +4,8 @@
   "window": {
     "from": "2025-12-22",
     "to": "2026-12-22",
-    "start_utc": "2025-12-22T01:20:38Z",
-    "end_utc": "2026-12-22T01:20:38Z",
+    "start_utc": "2025-12-22T08:46:01Z",
+    "end_utc": "2026-12-22T08:46:01Z",
     "label": "Dec 2025 – Dec 2026"
   },
   "metrics": [
@@ -13,12 +13,12 @@
       "key": "github_contributions",
       "label": "Contributions in the last year",
       "short_label": "Contributions (1y)",
-      "value": 10458,
-      "note": "2026: 10,445"
+      "value": 10876,
+      "note": "2026: 10,863"
     },
     {
       "key": "commits_12m",
-      "value": 9883,
+      "value": 10301,
       "label": "Commits authored",
       "note": "365d · 67 public",
       "short_label": "Commits authored"
@@ -27,8 +27,8 @@
       "key": "coding_hours_12m",
       "label": "Coding hours (est.)",
       "short_label": "Coding hours",
-      "value": 851,
-      "note": "est. · 283 sessions"
+      "value": 866,
+      "note": "est. · 289 sessions"
     },
     {
       "key": "owned_repos",
@@ -48,19 +48,19 @@
   "languages": [
     {
       "name": "TypeScript",
-      "share": 46.0
+      "share": 46.6
     },
     {
       "name": "Dart",
-      "share": 13.5
+      "share": 13.3
     },
     {
       "name": "C#",
-      "share": 9.7
+      "share": 9.6
     },
     {
       "name": "HTML",
-      "share": 9.7
+      "share": 9.5
     },
     {
       "name": "Python",
@@ -68,11 +68,11 @@
     },
     {
       "name": "PLpgSQL",
-      "share": 6.6
+      "share": 6.5
     },
     {
       "name": "Other",
-      "share": 5.5
+      "share": 5.4
     }
   ],
   "languages_note": "Share of code by bytes across owned repositories, public and private",
@@ -80,11 +80,11 @@
   "scope": "Repositories visible to the authenticated owner; default-branch commits",
   "measurement": {
     "scope": "Repositories visible to the authenticated owner; default-branch commits",
-    "commits_12m": 9883,
+    "commits_12m": 10301,
     "public": 67,
-    "private": 9816,
-    "coding_hours_12m": 851,
-    "coding_sessions_12m": 283,
+    "private": 10234,
+    "coding_hours_12m": 866,
+    "coding_sessions_12m": 289,
     "repos_contributed_12m": 72,
     "repos_contributed_owned": 59,
     "repos_contributed_collab": 13,
@@ -97,13 +97,13 @@
       "rolling": true,
       "from": "2025-12-22",
       "to": "2026-12-22",
-      "start_utc": "2025-12-22T01:20:38Z",
-      "end_utc": "2026-12-22T01:20:38Z"
+      "start_utc": "2025-12-22T08:46:01Z",
+      "end_utc": "2026-12-22T08:46:01Z"
     },
-    "github_contributions": 10458,
-    "restricted_contributions": 10297,
+    "github_contributions": 10876,
+    "restricted_contributions": 10715,
     "github_commit_contributions": 138,
-    "github_contributions_year": 10445,
+    "github_contributions_year": 10863,
     "profile_fingerprint": "eb12b42c8f3e9cf3c4b9010eabca97542a6f33ece37405d1acff0c68128a51c2"
   },
   "collaboration_evidence": {
@@ -128,13 +128,13 @@
       "visual_evidence": "3 commits · 0 PRs"
     }
   },
-  "measured_at_utc": "2026-12-22T01:20:38Z",
+  "measured_at_utc": "2026-12-22T08:46:01Z",
   "contribution_window": {
     "year": 2026,
     "rolling": true,
     "from": "2025-12-22",
     "to": "2026-12-22",
-    "start_utc": "2025-12-22T01:20:38Z",
-    "end_utc": "2026-12-22T01:20:38Z"
+    "start_utc": "2025-12-22T08:46:01Z",
+    "end_utc": "2026-12-22T08:46:01Z"
   }
 }
