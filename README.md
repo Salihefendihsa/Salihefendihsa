@@ -36,7 +36,7 @@
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/v5/proof-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/v5/proof-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/v5/proof-desktop-dark.svg">
-  <img alt="Verified engineering footprint: 11,257 GitHub contributions in the last year, 10,683 commits authored in the last 365 days, 72 repositories contributed to, 79 owned repositories, 13 verified collaborations; last published successful measurement 2026-12-23T09:50:29Z" src="assets/v5/proof-desktop-light.svg" width="100%">
+  <img alt="Verified engineering footprint: 11,300 GitHub contributions in the last year, 10,725 commits authored in the last 365 days, 72 repositories contributed to, 79 owned repositories, 13 verified collaborations; last published successful measurement 2026-12-23T17:12:28Z" src="assets/v5/proof-desktop-light.svg" width="100%">
 </picture>
 
 <details>
@@ -44,15 +44,15 @@
 
 <br>
 
-- **11,257 GitHub contributions in the last year** (11,253 in 2026 so far) — the same numbers GitHub shows above the profile graph: GraphQL `contributionsCollection` calendar `totalContributions` for the rolling last-year window [2025-12-23T09:50:29Z, 2026-12-23T09:50:29Z]. GitHub reports 11,105 restricted contributions in this collection; their repository identities are not published here. This total follows GitHub's contribution rules and is not a commit count. [View the graph](https://github.com/Salihefendihsa).
-- **10,683 commits authored in the last 365 days** — 60 public and 10,623 private. GitHub-linked author login on accessible repositories' default branches; each SHA counted once across repositories. This authored-commit measure has a different time window and eligibility rules from the contribution graph.
-- **882 estimated coding hours in the last 365 days** — derived from the timestamps of the authored commits above (287 working sessions). Commits less than 2 hours apart are one session and the time between them is counted; each session adds 30 minutes for work before its first commit. Time without commits (reading, design, meetings) is not counted, so this is an estimate, not a timesheet.
+- **11,300 GitHub contributions in the last year** (11,296 in 2026 so far) — the same numbers GitHub shows above the profile graph: GraphQL `contributionsCollection` calendar `totalContributions` for the rolling last-year window [2025-12-23T17:12:28Z, 2026-12-23T17:12:28Z]. GitHub reports 11,148 restricted contributions in this collection; their repository identities are not published here. This total follows GitHub's contribution rules and is not a commit count. [View the graph](https://github.com/Salihefendihsa).
+- **10,725 commits authored in the last 365 days** — 60 public and 10,665 private. GitHub-linked author login on accessible repositories' default branches; each SHA counted once across repositories. This authored-commit measure has a different time window and eligibility rules from the contribution graph.
+- **888 estimated coding hours in the last 365 days** — derived from the timestamps of the authored commits above (287 working sessions). Commits less than 2 hours apart are one session and the time between them is counted; each session adds 30 minutes for work before its first commit. Time without commits (reading, design, meetings) is not counted, so this is an estimate, not a timesheet.
 - **72 repositories contributed to** — 59 owned and 13 partner-owned. A qualifying authored default-branch commit or authored pull request in the period is required.
 - **79 owned repositories** — 26 public and 53 private, as visible to the statistics credential at measurement time; this snapshot includes the profile repository.
 - **13 verified collaborations** — partner-owned repositories with a qualifying commit or pull request in the period. Mere access is not evidence.
-- **Authored activity period:** UTC [2025-12-23T09:50:29Z, 2026-12-23T09:50:29Z) (365 days). Last published successful measurement: 2026-12-23T09:50:29Z. Access scope: repositories visible to the owner's credential. The profile repository is excluded from activity counts so automated card commits cannot raise them. Hourly runs are not instant synchronization. If values have not changed, the last published successful time stays visible and no commit is made; newer successful no-op runs appear in Actions history.
+- **Authored activity period:** UTC [2025-12-23T17:12:28Z, 2026-12-23T17:12:28Z) (365 days). Last published successful measurement: 2026-12-23T17:12:28Z. Access scope: repositories visible to the owner's credential. The profile repository is excluded from activity counts so automated card commits cannot raise them. Hourly runs are not instant synchronization. If values have not changed, the last published successful time stays visible and no commit is made; newer successful no-op runs appear in Actions history.
 - Private contribution visibility and credential access can change which contributions GitHub returns.
-- **Code by language** across token-visible owned repositories: TypeScript 45.3 %, Dart 12.6 %, Python 12.0 %, HTML 9.6 %, C# 9.1 %, PLpgSQL 6.2 %, Other 5.2 %. GitHub language bytes measured with the same credential on 2026-12-23.
+- **Code by language** across token-visible owned repositories: TypeScript 45.3 %, Dart 12.6 %, Python 12.0 %, HTML 9.6 %, C# 9.1 %, PLpgSQL 6.1 %, Other 5.2 %. GitHub language bytes measured with the same credential on 2026-12-23.
 
 </details>
 <!-- PROOF:END -->
