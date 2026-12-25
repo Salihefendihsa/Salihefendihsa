@@ -4,8 +4,8 @@
   "window": {
     "from": "2025-12-25",
     "to": "2026-12-25",
-    "start_utc": "2025-12-25T13:34:49Z",
-    "end_utc": "2026-12-25T13:34:49Z",
+    "start_utc": "2025-12-25T19:45:25Z",
+    "end_utc": "2026-12-25T19:45:25Z",
     "label": "Dec 2025 – Dec 2026"
   },
   "metrics": [
@@ -13,12 +13,12 @@
       "key": "github_contributions",
       "label": "Contributions in the last year",
       "short_label": "Contributions (1y)",
-      "value": 11990,
-      "note": "2026: 11,990"
+      "value": 12019,
+      "note": "2026: 12,019"
     },
     {
       "key": "commits_12m",
-      "value": 11378,
+      "value": 11404,
       "label": "Commits authored",
       "note": "365d · 60 public",
       "short_label": "Commits authored"
@@ -27,7 +27,7 @@
       "key": "coding_hours_12m",
       "label": "Coding hours (est.)",
       "short_label": "Coding hours",
-      "value": 923,
+      "value": 925,
       "note": "est. · 290 sessions"
     },
     {
@@ -80,10 +80,10 @@
   "scope": "Repositories visible to the authenticated owner; default-branch commits",
   "measurement": {
     "scope": "Repositories visible to the authenticated owner; default-branch commits",
-    "commits_12m": 11378,
+    "commits_12m": 11404,
     "public": 60,
-    "private": 11318,
-    "coding_hours_12m": 923,
+    "private": 11344,
+    "coding_hours_12m": 925,
     "coding_sessions_12m": 290,
     "repos_contributed_12m": 74,
     "repos_contributed_owned": 61,
@@ -97,13 +97,13 @@
       "rolling": true,
       "from": "2025-12-25",
       "to": "2026-12-25",
-      "start_utc": "2025-12-25T13:34:49Z",
-      "end_utc": "2026-12-25T13:34:49Z"
+      "start_utc": "2025-12-25T19:45:25Z",
+      "end_utc": "2026-12-25T19:45:25Z"
     },
-    "github_contributions": 11990,
-    "restricted_contributions": 11842,
+    "github_contributions": 12019,
+    "restricted_contributions": 11871,
     "github_commit_contributions": 126,
-    "github_contributions_year": 11990,
+    "github_contributions_year": 12019,
     "profile_fingerprint": "eb12b42c8f3e9cf3c4b9010eabca97542a6f33ece37405d1acff0c68128a51c2"
   },
   "collaboration_evidence": {
@@ -128,13 +128,13 @@
       "visual_evidence": "3 commits · 0 PRs"
     }
   },
-  "measured_at_utc": "2026-12-25T13:34:49Z",
+  "measured_at_utc": "2026-12-25T19:45:25Z",
   "contribution_window": {
     "year": 2026,
     "rolling": true,
     "from": "2025-12-25",
     "to": "2026-12-25",
-    "start_utc": "2025-12-25T13:34:49Z",
-    "end_utc": "2026-12-25T13:34:49Z"
+    "start_utc": "2025-12-25T19:45:25Z",
+    "end_utc": "2026-12-25T19:45:25Z"
   }
 }
