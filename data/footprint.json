@@ -1,11 +1,11 @@
 {
   "$comment": "GitHub contributions use the rolling last-year window shown on the profile graph. Other activity uses token-visible repositories in rolling UTC 365-day window [start_utc,end_utc). GitHub-linked author on default-branch commits; globally unique SHA. Profile repository excluded from activity; owned count includes it. Partner evidence is authored commit or PR. No private names stored.",
-  "measured_on": "2026-12-27",
+  "measured_on": "2026-12-28",
   "window": {
-    "from": "2025-12-27",
-    "to": "2026-12-27",
-    "start_utc": "2025-12-27T20:36:25Z",
-    "end_utc": "2026-12-27T20:36:25Z",
+    "from": "2025-12-28",
+    "to": "2026-12-28",
+    "start_utc": "2025-12-28T00:57:52Z",
+    "end_utc": "2026-12-28T00:57:52Z",
     "label": "Dec 2025 – Dec 2026"
   },
   "metrics": [
@@ -13,12 +13,12 @@
       "key": "github_contributions",
       "label": "Contributions in the last year",
       "short_label": "Contributions (1y)",
-      "value": 12052,
-      "note": "2026: 12,052"
+      "value": 12066,
+      "note": "2026: 12,066"
     },
     {
       "key": "commits_12m",
-      "value": 11437,
+      "value": 11450,
       "label": "Commits authored",
       "note": "365d · 60 public",
       "short_label": "Commits authored"
@@ -27,15 +27,15 @@
       "key": "coding_hours_12m",
       "label": "Coding hours (est.)",
       "short_label": "Coding hours",
-      "value": 930,
-      "note": "est. · 293 sessions"
+      "value": 933,
+      "note": "est. · 294 sessions"
     },
     {
       "key": "owned_repos",
       "label": "Repositories",
       "short_label": "Repositories",
-      "value": 81,
-      "note": "26 public · 55 priv."
+      "value": 82,
+      "note": "26 public · 56 priv."
     },
     {
       "key": "verified_collaborations",
@@ -48,7 +48,7 @@
   "languages": [
     {
       "name": "TypeScript",
-      "share": 44.1
+      "share": 44.0
     },
     {
       "name": "Dart",
@@ -56,7 +56,7 @@
     },
     {
       "name": "Python",
-      "share": 12.1
+      "share": 12.2
     },
     {
       "name": "HTML",
@@ -68,7 +68,7 @@
     },
     {
       "name": "PLpgSQL",
-      "share": 6.0
+      "share": 5.9
     },
     {
       "name": "Other",
@@ -80,30 +80,30 @@
   "scope": "Repositories visible to the authenticated owner; default-branch commits",
   "measurement": {
     "scope": "Repositories visible to the authenticated owner; default-branch commits",
-    "commits_12m": 11437,
+    "commits_12m": 11450,
     "public": 60,
-    "private": 11377,
-    "coding_hours_12m": 930,
-    "coding_sessions_12m": 293,
-    "repos_contributed_12m": 74,
-    "repos_contributed_owned": 61,
+    "private": 11390,
+    "coding_hours_12m": 933,
+    "coding_sessions_12m": 294,
+    "repos_contributed_12m": 75,
+    "repos_contributed_owned": 62,
     "repos_contributed_collab": 13,
-    "owned_repos": 81,
+    "owned_repos": 82,
     "owned_public": 26,
-    "owned_private": 55,
+    "owned_private": 56,
     "verified_collaborations": 13,
     "contribution_window": {
       "year": 2026,
       "rolling": true,
-      "from": "2025-12-27",
-      "to": "2026-12-27",
-      "start_utc": "2025-12-27T20:36:25Z",
-      "end_utc": "2026-12-27T20:36:25Z"
+      "from": "2025-12-28",
+      "to": "2026-12-28",
+      "start_utc": "2025-12-28T00:57:52Z",
+      "end_utc": "2026-12-28T00:57:52Z"
     },
-    "github_contributions": 12052,
-    "restricted_contributions": 11904,
+    "github_contributions": 12066,
+    "restricted_contributions": 11918,
     "github_commit_contributions": 126,
-    "github_contributions_year": 12052,
+    "github_contributions_year": 12066,
     "profile_fingerprint": "eb12b42c8f3e9cf3c4b9010eabca97542a6f33ece37405d1acff0c68128a51c2"
   },
   "collaboration_evidence": {
@@ -128,13 +128,13 @@
       "visual_evidence": "3 commits · 0 PRs"
     }
   },
-  "measured_at_utc": "2026-12-27T20:36:25Z",
+  "measured_at_utc": "2026-12-28T00:57:52Z",
   "contribution_window": {
     "year": 2026,
     "rolling": true,
-    "from": "2025-12-27",
-    "to": "2026-12-27",
-    "start_utc": "2025-12-27T20:36:25Z",
-    "end_utc": "2026-12-27T20:36:25Z"
+    "from": "2025-12-28",
+    "to": "2026-12-28",
+    "start_utc": "2025-12-28T00:57:52Z",
+    "end_utc": "2026-12-28T00:57:52Z"
   }
 }
