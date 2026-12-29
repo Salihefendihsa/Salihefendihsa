@@ -494,6 +494,9 @@
   ],
   "archive_overrides": {
     "$comment": "Curated English text for public repositories that are not part of a product family. Keys are public repository names owned by the profile owner. 'group' selects the archive group; unknown public repositories default to 'Tools & Research' unless their topics mark them as coursework.",
+    "efendi-games": {
+      "group": "Tools & Research"
+    },
     "LLMChatbot": {
       "display_name": "LLM Chatbot",
       "summary": "Streaming, multi-turn chatbot backend on the OpenAI-compatible Chat Completions API with a console client and tests.",
