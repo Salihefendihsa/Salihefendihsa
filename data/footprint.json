@@ -1,11 +1,11 @@
 {
   "$comment": "GitHub contributions use the rolling last-year window shown on the profile graph. Other activity uses token-visible repositories in rolling UTC 365-day window [start_utc,end_utc). GitHub-linked author on default-branch commits; globally unique SHA. Profile repository excluded from activity; owned count includes it. Partner evidence is authored commit or PR. No private names stored.",
-  "measured_on": "2027-01-01",
+  "measured_on": "2027-01-02",
   "window": {
-    "from": "2026-01-01",
-    "to": "2027-01-01",
-    "start_utc": "2026-01-01T22:40:42Z",
-    "end_utc": "2027-01-01T22:40:42Z",
+    "from": "2026-01-02",
+    "to": "2027-01-02",
+    "start_utc": "2026-01-02T03:22:43Z",
+    "end_utc": "2027-01-02T03:22:43Z",
     "label": "Jan 2026 – Jan 2027"
   },
   "metrics": [
@@ -95,10 +95,10 @@
     "contribution_window": {
       "year": 2027,
       "rolling": true,
-      "from": "2026-01-01",
-      "to": "2027-01-01",
-      "start_utc": "2026-01-01T22:40:42Z",
-      "end_utc": "2027-01-01T22:40:42Z"
+      "from": "2026-01-02",
+      "to": "2027-01-02",
+      "start_utc": "2026-01-02T03:22:43Z",
+      "end_utc": "2027-01-02T03:22:43Z"
     },
     "github_contributions": 12078,
     "restricted_contributions": 11930,
@@ -128,13 +128,13 @@
       "visual_evidence": "3 commits · 0 PRs"
     }
   },
-  "measured_at_utc": "2027-01-01T22:40:42Z",
+  "measured_at_utc": "2027-01-02T03:22:43Z",
   "contribution_window": {
     "year": 2027,
     "rolling": true,
-    "from": "2026-01-01",
-    "to": "2027-01-01",
-    "start_utc": "2026-01-01T22:40:42Z",
-    "end_utc": "2027-01-01T22:40:42Z"
+    "from": "2026-01-02",
+    "to": "2027-01-02",
+    "start_utc": "2026-01-02T03:22:43Z",
+    "end_utc": "2027-01-02T03:22:43Z"
   }
 }
